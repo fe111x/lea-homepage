@@ -32,6 +32,16 @@ Alle Texte, Preise und Angebote befinden sich in `src/data/content.ts`. Das Prof
 - Kontaktformular
 - Footer mit Impressum/Datenschutz-Platzhaltern
 
+## GitHub einrichten (nur lokal)
+
+Für Push und Repository-Setup auf GitHub — **Token nur lokal im Terminal**, nie auf der Website:
+
+```bash
+npm run github:setup
+```
+
+Ausführliche Anleitung: [SETUP-GITHUB.md](./SETUP-GITHUB.md)
+
 ## Deployment
 
 ```bash

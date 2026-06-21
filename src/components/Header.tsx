@@ -118,7 +118,7 @@ export default function Header() {
         <>
           <button
             type="button"
-            className="fixed inset-0 top-[calc(3.5rem+env(safe-area-inset-top,0px))] z-[-1] bg-navy/20 backdrop-blur-[2px] md:hidden"
+            className="fixed inset-x-0 bottom-0 top-14 bg-navy/20 backdrop-blur-[2px] md:hidden"
             aria-label="Menü schließen"
             onClick={closeMenu}
             tabIndex={-1}
@@ -126,7 +126,7 @@ export default function Header() {
           <nav
             ref={mobileNavRef}
             id="mobile-nav"
-            className="animate-slide-down border-t border-navy/10 bg-cream/98 px-4 py-4 backdrop-blur-md sm:px-6 sm:py-6 md:hidden"
+            className="relative animate-slide-down border-t border-navy/10 bg-cream/98 px-4 py-4 backdrop-blur-md sm:px-6 sm:py-6 md:hidden"
             aria-label="Mobile Navigation"
           >
             <div className="flex flex-col gap-1">
